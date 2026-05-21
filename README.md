@@ -25,25 +25,25 @@ The entire stack is containerized with Docker Compose and separated into isolate
                         └──────────────────────┬──────────────────────┘
                                                │
                         ┌──────────────────────▼──────────────────────┐
-                        │            Linux Production Server           │
+                        │            Linux Production Server          │
                         │                                             │
-                        │  ┌─────────┐  ┌─────────┐  ┌───────────┐  │
-                        │  │  Nginx  │  │ Vue 3   │  │ Node.js / │  │
-                        │  │ Reverse │──│ (Vite)  │  │ Express   │  │
-                        │  │  Proxy  │  │ SPA     │  │ REST API  │  │
-                        │  └─────────┘  └─────────┘  └─────┬─────┘  │
+                        │  ┌─────────┐  ┌─────────┐  ┌───────────┐    │
+                        │  │  Nginx  │  │ Vue 3   │  │ Node.js / │    │
+                        │  │ Reverse │──│ (Vite)  │  │ Express   │    │
+                        │  │  Proxy  │  │ SPA     │  │ REST API  │    │
+                        │  └─────────┘  └─────────┘  └─────┬─────┘    │
                         │                                   │         │
-                        │  ┌─────────────┐  ┌──────────────▼──────┐  │
-                        │  │   MongoDB   │  │       MinIO          │  │
-                        │  │ Replica Set │  │  Object Storage      │  │
-                        │  │             │  │  (PDF · IMG · DOCX)  │  │
-                        │  └─────────────┘  └─────────────────────┘  │
+                        │  ┌─────────────┐  ┌──────────────▼──────┐   │
+                        │  │   MongoDB   │  │       MinIO         │   │
+                        │  │ Replica Set │  │  Object Storage     │   │
+                        │  │             │  │  (PDF · IMG · DOCX) │   │
+                        │  └─────────────┘  └─────────────────────┘   │
                         │                                             │
-                        │  ┌──────────────────────────────────────┐  │
-                        │  │         Monitoring Stack              │  │
-                        │  │  Prometheus · Grafana · cAdvisor      │  │
-                        │  │  Node Exporter · Winston Logging      │  │
-                        │  └──────────────────────────────────────┘  │
+                        │  ┌──────────────────────────────────────┐   │
+                        │  │         Monitoring Stack             │   │
+                        │  │  Prometheus · Grafana · cAdvisor     │   │
+                        │  │  Node Exporter · Winston Logging     │   │
+                        │  └──────────────────────────────────────┘   │
                         └─────────────────────────────────────────────┘
 ```
 
